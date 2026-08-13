@@ -1,0 +1,27 @@
+body {
+    background-color: greenyellow;
+}
+
+h1 {
+    color: brown;
+}
+
+h2 {
+    font-family: Impact, sans-serif; /* Muy bien por incluir la fuente de respaldo */
+}
+
+p {
+    background-color: yellow;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover; 
+}
+
+.prueba {
+    background-color: cyan;
+    font-family: Georgia, serif; /* Se agregó la fuente de respaldo y se capitalizó correctamente */
+    font-size: 30px;
+}
